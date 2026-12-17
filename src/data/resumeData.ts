@@ -156,8 +156,8 @@ export const RESUME_DATA = {
       name: 'LiteraHub',
       company: 'Zee Learn',
       description:
-        'Comprehensive K-12 education platform integrating attendance, academic tracking, notifications, and content delivery—built from scratch and shipped to Android and iOS.',
-      stack: ['Flutter', 'GetX', 'Hive'],
+        'Comprehensive K-12 education platform integrating attendance, academic tracking, notifications, and content delivery—built from scratch and shipped to Android, iOS, and Web.',
+      stack: ['Flutter', 'GetX', 'Hive', 'Web'],
       links: [
         {
           label: 'Play Store',
@@ -168,6 +168,11 @@ export const RESUME_DATA = {
           label: 'App Store',
           url: 'https://apps.apple.com/in/app/literahub/id6511244586',
           kind: 'appstore',
+        },
+        {
+          label: 'Web App',
+          url: 'http://literanova.mountlitera.com/',
+          kind: 'web',
         },
       ],
     },
@@ -191,9 +196,19 @@ export const RESUME_DATA = {
       name: 'Intranet App (Intranet Portal)',
       company: 'Zee Learn',
       description:
-        'Enterprise intranet portal deployed on the web for internal organizational workflows at Zee Learn.',
-      stack: ['Flutter', 'Web'],
+        'Enterprise intranet application and web portal deployed across Android, iOS, and Web for internal organizational workflows at Zee Learn.',
+      stack: ['Flutter', 'Android', 'iOS', 'Web'],
       links: [
+        {
+          label: 'Play Store',
+          url: 'https://play.google.com/store/apps/details?id=com.zeelearn.intranet&pcampaignid=web_share',
+          kind: 'playstore',
+        },
+        {
+          label: 'App Store',
+          url: 'https://apps.apple.com/in/app/zeelearn-intranet/id6443464060',
+          kind: 'appstore',
+        },
         {
           label: 'Open Portal',
           url: 'https://intranetapp.zeelearn.com/',
